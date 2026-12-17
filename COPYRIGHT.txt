@@ -1,0 +1,38 @@
+COPYRIGHT AND NOTICE
+====================
+
+Project: Interactive ASCII Black Hole (Lively Wallpaper)
+Author: Arnav Srivastava (@Arnav-sys-29)
+Repository: https://github.com/Arnav-sys-29/ASCII-BLACKHOLE-INTERACTIVE-WALLPAPER
+Copyright (c) 2026 Arnav Srivastava. All rights reserved under the MIT License.
+
+1. License Grant
+----------------
+The source code, shaders, configuration files, and documentation in this
+repository are licensed under the MIT License. See the LICENSE file in the
+root directory for the full license text.
+
+2. Covered Files
+----------------
+- index.html             WebGL2 Schwarzschild black hole & ASCII renderer
+- LivelyInfo.json        Lively Wallpaper package metadata
+- LivelyProperties.json  Lively Wallpaper Customize menu schema
+- galaxy_line.png        Feathered Milky Way galaxy line reference texture
+- thumbnail.png          Library preview thumbnail (1280x720)
+- README.md              GitHub repository documentation & setup guide
+- README.txt             Offline package installation & usage instructions
+- LICENSE                MIT License text
+- COPYRIGHT.txt          This copyright and notice file
+
+3. Attribution & Redistribution
+-------------------------------
+If you redistribute, modify, or publish derivative works of this wallpaper
+package (including modified Lively Wallpaper packages or forks), please retain
+the original copyright notice and the MIT License text in LICENSE.
+
+4. Trademarks & Third-Party Software
+------------------------------------
+"Lively Wallpaper" is a project by Dani John (rocksdanister) and is not
+affiliated with or endorsed by the author of this wallpaper. This package
+uses the Lively Wallpaper Web Wallpaper API (`livelyPropertyListener`,
+`LivelyInfo.json`, and `LivelyProperties.json`).

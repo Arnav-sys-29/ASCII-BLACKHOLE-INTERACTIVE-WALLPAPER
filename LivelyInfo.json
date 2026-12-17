@@ -1,0 +1,24 @@
+{
+  "AppVersion": "2.1.0.0",
+  "Title": "Interactive ASCII Black Hole",
+  "Thumbnail": "thumbnail.png",
+  "Preview": "thumbnail.png",
+  "Desc": "Interactive 3D Schwarzschild black hole rendered in real-time ASCII with a toggleable Milky Way galaxy line image backdrop, polar gamma-ray jets, hover dispersion physics, and full Lively Wallpaper customization.",
+  "Author": "Arnav Srivastava",
+  "License": "MIT",
+  "Contact": "https://github.com/Arnav-sys-29/ASCII-BLACKHOLE-INTERACTIVE-WALLPAPER",
+  "Type": 1,
+  "FileName": "index.html",
+  "Arguments": "",
+  "IsAbsolutePath": false,
+  "Id": null,
+  "Tags": [
+    "ascii",
+    "black hole",
+    "space",
+    "galaxy",
+    "interactive",
+    "webgl"
+  ],
+  "Version": 0
+}
