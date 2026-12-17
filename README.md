@@ -6,6 +6,22 @@ An interactive 3D Schwarzschild black hole wallpaper rendered in real-time ASCII
 
 ---
 
+## Screenshots
+
+More full-resolution (`1920×1080`) marketing & showcase screenshots are available in the [`ss/`](ss) folder:
+
+| Cosmic Silver (Default) | Gargantua Gold |
+| :---: | :---: |
+| ![Cosmic Silver](ss/01-cosmic-silver-default.png) | ![Gargantua Gold](ss/02-gargantua-gold.png) |
+| **Relativistic Fire** | **Quasar Blue (`Matrix` ASCII)** |
+| ![Relativistic Fire](ss/03-relativistic-fire.png) | ![Quasar Blue Matrix](ss/04-quasar-blue-matrix.png) |
+| **Nebula Violet (Hover Dispersion)** | **Luminet B&W (`Stipple`)** |
+| ![Nebula Violet Hover](ss/05-nebula-violet-hover-dispersion.png) | ![Luminet B&W](ss/06-luminet-bw-stipple.png) |
+
+Also check out [`ss/07-event-emerald-blocks.png`](ss/07-event-emerald-blocks.png) for the **Event Emerald** palette with the **Blocks** ASCII character set and polar gamma-ray jets.
+
+---
+
 ## How to Download & Use in Lively Wallpaper
 
 1. **Download the Wallpaper `.zip`**
